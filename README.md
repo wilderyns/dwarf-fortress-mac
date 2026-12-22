@@ -4,12 +4,14 @@ One-command installer for **Dwarf Fortress** on macOS with Steam Premium graphic
 
 > Runs DF Classic (free) using the Steam Windows binary under Wine, with all Premium assets pulled from your Steam account.
 
+This is a maintained fork of [ijscott's original repository](https://github.com/ijscott/dwarf-fortress-mac) that I intend to keep up to date with Dwarf Fortress and DFHack (at least within a week of a new release).
+
 ## What you get
 
-- ✅ Dwarf Fortress 53.17
+- ✅ Dwarf Fortress 53.18
 - ✅ Steam Premium graphics (graphical tilesets, creature sprites, UI art)
 - ✅ Steam Premium audio (full soundtrack, SFX, ambience)
-- ✅ DFHack 53.17-r1
+- ✅ DFHack 53.18-r1
 - ✅ Double-clickable `Dwarf Fortress.app`
 - ✅ Settings → Done works (no crash)
 
@@ -23,13 +25,13 @@ One-command installer for **Dwarf Fortress** on macOS with Steam Premium graphic
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ijscott/dwarf-fortress-mac/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/wilderyns/dwarf-fortress-mac/main/install.sh | bash
 ```
 
 Or clone and run:
 
 ```bash
-git clone https://github.com/ijscott/dwarf-fortress-mac.git
+git clone https://github.com/wilderyns/dwarf-fortress-mac.git
 bash dwarf-fortress-mac/install.sh
 ```
 
@@ -71,6 +73,14 @@ DF Classic and DF Steam share the same codebase but the Classic binary ships wit
 **No audio:** Go to Settings → Sound in-game and confirm volumes are set. First launch may take a moment for DXVK shader compilation.
 
 **Settings → Done crashes:** The installer patches this automatically. If it recurs, re-run the installer.
+
+## Changes from ijscott/dwarf-fortress-mac
+
+- Version updates
+- Added DFHack with DFHack console disabled to prevent an additional taskbar window
+- Added a Dwarf Fortress app icon as base64 in the install script which is written to the app bundle
+- Removed --no-quarantine flag from Homebrew as it's now removed following Homebrew/brew#20755 and Homebrew/brew#20973
+- [Fixed wine bottle check](https://github.com/wilderyns/dwarf-fortress-mac/commit/2b664c8e7d0149c2a36aaed8688502f1ca3edbd8)
 
 ## Legal
 
