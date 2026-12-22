@@ -4,7 +4,7 @@ One-command installer for **Dwarf Fortress** on macOS with Steam Premium graphic
 
 > Runs DF Classic (free) using the Steam Windows binary under Wine, with all Premium assets pulled from your Steam account.
 
-This is a maintained fork of [ijscott's original repository](https://github.com/ijscott/dwarf-fortress-mac) that I intend to keep up to date with Dwarf Fortress and DFHack. The repository uses Github Actions to automatically update the script when a new Dwarf Fortess or DFHack release is available which is tagged as prerelease and 'untested' until I get around to testing it.
+This is a maintained fork of [ijscott's original repository](https://github.com/ijscott/dwarf-fortress-mac) that I intend to keep up to date with Dwarf Fortress and DFHack. The repository uses Github Actions to automatically update the script when a new Dwarf Fortess or DFHack release is available which is tagged as prerelease and 'untested' until I get around to testing it. Release tags follow the format df{DF-VERSION}_dfh{DFHACK-VERSION}_sv{SCRIPT-VERSION}. 
 
 ## What you get
 
