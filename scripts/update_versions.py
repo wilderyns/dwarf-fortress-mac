@@ -114,7 +114,7 @@ def main():
 
     if (game, dfhack) != (current_df, current_hack):
         script_version = installer_version(script_text, "VERSION", GAME_VERSION)
-        tag = f"df{game}-dfh{dfhack}-{script_version}-untested"
+        tag = f"df{game}_dfh{dfhack}_sv{script_version}_untested"
         print(f"Untested release tag: {tag}")
         if output_file := os.environ.get("GITHUB_OUTPUT"):
             with Path(output_file).open("a", encoding="utf-8") as output:

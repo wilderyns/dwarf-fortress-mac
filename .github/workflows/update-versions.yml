@@ -51,7 +51,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tags=$(git tag --list --merged HEAD --sort=version:refname 'df*-dfh*-*-untested')
+          tags=$(git tag --list --merged HEAD --sort=version:refname 'df*_dfh*_sv*_untested')
           if [[ -z "$tags" ]]; then
             exit 0
           fi
