@@ -11,7 +11,7 @@
 #    · Whisky    (https://github.com/Whisky-App/Whisky/releases)
 #    · Steam account that owns Dwarf Fortress
 #
-VERSION="1.1.0"
+VERSION="1.1.1"
 
 # Quick help / version — used by Homebrew test block and curious users
 if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
@@ -33,9 +33,9 @@ GAME_DIR="$INSTALL_DIR/game"
 WINE_DIR="$INSTALL_DIR/wine"
 APP_PATH="$HOME/Applications/Dwarf Fortress.app"
 
-DF_VERSION="53_17"
+DF_VERSION="53_18"
 DF_CLASSIC_URL="https://www.bay12games.com/dwarves/df_${DF_VERSION}_win.zip"
-DFHACK_VERSION="53.17-r1"
+DFHACK_VERSION="53.18-r1"
 DFHACK_URL="https://github.com/DFHack/dfhack/releases/download/${DFHACK_VERSION}/dfhack-${DFHACK_VERSION}-Windows-64bit.zip"
 
 STEAM_APP_ID="975370"
