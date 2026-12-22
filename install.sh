@@ -11,7 +11,7 @@
 #    · Whisky    (https://github.com/Whisky-App/Whisky/releases)
 #    · Steam account that owns Dwarf Fortress
 #
-VERSION="1.1.1"
+VERSION="53.18"
 
 # Quick help / version — used by Homebrew test block and curious users
 if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
