@@ -26,6 +26,8 @@ This is a maintained fork of [ijscott's original repository](https://github.com/
 
 The repository uses Github Actions to automatically update the script when a new Dwarf Fortess or DFHack release is available which is tagged as prerelease and 'untested' until I get around to testing it. Release tags follow the format df{DF-VERSION}_dfh{DFHACK-VERSION}_sv{SCRIPT-VERSION}. _untested is appended to the end after every automated change until I get around to checking if everything works.
 
+Of course you can manually specify the release you download by changing the ```DF_VERSION``` and ```DFHACK_VERSION``` variables in the script.
+
 ## Install
 
 ```bash
